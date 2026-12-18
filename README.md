@@ -1,6 +1,6 @@
 # E-Commerce Sales Analysis | E-Ticaret Satış Analizi
 
-**Tools:** Microsoft Excel  
+**Tools:** Microsoft Excel, Microsoft SQL Server
 **Project Type:** Data Analysis / Veri Analizi  
 **Dataset:** Synthetic E-Commerce Sales Data / Sentetik E-Ticaret Satış Verisi
 
