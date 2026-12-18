@@ -232,6 +232,37 @@ Category, city, product, and daily revenue findings are presented in the Excel d
 - `e_ticaret_satis_analizi.xlsx` — Excel workbook containing the dataset, calculations, PivotTables, and dashboard.
 - `images/sales_dashboard.png` — Dashboard screenshot.
 
+## 9. SQL Analysis – Data Quality Checks
+
+After completing the Excel analysis, the dataset was imported into Microsoft SQL Server to perform data quality checks.
+
+**Database:** `ECommerceSalesAnalysis`  
+**Table:** `dbo.SatisVerisi`  
+**Tool:** Microsoft SQL Server
+
+### Data Quality Checks
+
+The following checks were performed:
+
+1. **Duplicate Order IDs:** Checked for repeated order identifiers.
+2. **Missing Values:** Checked all columns for NULL values.
+3. **Data Consistency:** Checked for invalid quantities, negative prices, and inconsistencies in total amounts.
+4. **Date Validity:** Examined the earliest and latest order dates.
+5. **Future Dates:** Checked for order dates later than the current date.
+6. **Duplicate Records:** Checked for completely identical rows.
+
+### SQL Concepts Applied
+
+- SELECT and WHERE
+- GROUP BY and HAVING
+- Aggregate Functions (COUNT, MIN, MAX)
+- CASE WHEN
+- NULL handling
+- Data validation
+- Duplicate detection
+
+**SQL File:** `SQL/data_quality_checks.sql`
+
 ---
 
 # 🇹🇷 Türkçe
@@ -451,6 +482,34 @@ Kategori, şehir, ürün ve günlük gelir analizlerinin sonuçları Excel dashb
 - `e_ticaret_satis_analizi.xlsx` — Veri setini, hesaplamaları, PivotTable'ları ve dashboard'u içeren Excel dosyası.
 - `images/sales_dashboard.png` — Dashboard ekran görüntüsü.
 
+## 9. SQL Analizi – Veri Kalitesi Kontrolleri
+
+Excel analizinin tamamlanmasının ardından veri seti, veri kalitesi kontrollerini gerçekleştirmek amacıyla Microsoft SQL Server'a aktarılmıştır.
+
+**Veritabanı:** `ECommerceSalesAnalysis`  
+**Tablo:** `dbo.SatisVerisi`  
+**Araç:** Microsoft SQL Server
+
+### Gerçekleştirilen Veri Kalitesi Kontrolleri
+
+1. **Tekrarlanan Sipariş Numaraları:** Aynı sipariş numarasının birden fazla kez geçip geçmediği kontrol edildi.
+2. **Eksik Değerler:** Tüm sütunlardaki NULL değerler incelendi.
+3. **Veri Tutarlılığı:** Geçersiz adetler, negatif fiyatlar ve toplam tutar uyuşmazlıkları kontrol edildi.
+4. **Tarih Geçerliliği:** En eski ve en yeni sipariş tarihleri incelendi.
+5. **Gelecek Tarihler:** Mevcut tarihten sonraki sipariş tarihleri kontrol edildi.
+6. **Tekrarlanan Kayıtlar:** Tamamen aynı olan satırlar kontrol edildi.
+
+### Kullanılan SQL Konuları
+
+- SELECT ve WHERE
+- GROUP BY ve HAVING
+- Aggregate Functions (COUNT, MIN, MAX)
+- CASE WHEN
+- NULL kontrolü
+- Veri doğrulama
+- Tekrarlanan kayıtların tespiti
+
+**SQL Dosyası:** `SQL/data_quality_checks.sql`
 ---
 
 **This project is part of my practical journey in data analysis.**
